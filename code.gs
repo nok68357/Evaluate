@@ -4,7 +4,7 @@
  * ------------------------------------------------------------------
  */
 
-const SPREADSHEET_ID = "1npK_qX0jTpg3NTJY4Mn1Y5hGazuKWLuJVIBA5NXZgCs"; 
+const SPREADSHEET_ID = ""; 
 const SHEET_USERS = "Users";
 const SHEET_SETTINGS = "Settings";
 const SHEET_DATA_MASTER = "Data";
